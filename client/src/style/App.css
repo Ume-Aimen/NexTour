@@ -1,0 +1,294 @@
+.site {
+  min-height: 100vh;
+  background: #f5fbff;
+  color: #0f172a;
+}
+
+.hero {
+  padding: 24px 40px 70px;
+  background: linear-gradient(135deg, #0f4c81, #0ca6a6);
+  color: #fff;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand-link {
+  text-decoration: none;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: 0.4px;
+}
+
+.menu-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.menu-links a {
+  color: #e8f6ff;
+  text-decoration: none;
+  font-size: 0.93rem;
+}
+
+.menu-links a:hover {
+  text-decoration: underline;
+}
+
+.auth-pill {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+}
+
+.hero-content {
+  max-width: 720px;
+  margin-top: 64px;
+}
+
+.hero-content h1 {
+  margin: 0 0 14px;
+  font-size: 2.35rem;
+  line-height: 1.2;
+}
+
+.hero-content p {
+  margin: 0;
+  font-size: 1.03rem;
+  opacity: 0.95;
+}
+
+.layout {
+  width: min(1200px, 94%);
+  margin: -36px auto 32px;
+  display: grid;
+  gap: 18px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #dcebf7;
+  border-radius: 18px;
+  box-shadow: 0 16px 35px rgba(15, 76, 129, 0.08);
+  padding: 18px;
+}
+
+.section-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.switches {
+  display: inline-flex;
+  background: #eaf6ff;
+  border-radius: 10px;
+  padding: 4px;
+}
+
+.switches button {
+  border: none;
+  background: transparent;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #16517f;
+}
+
+.switches .active-tab {
+  background: #0f4c81;
+  color: #fff;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.92rem;
+  color: #1a3652;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid #c5dff2;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+  background: #fff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #73b9ed;
+  border-color: #73b9ed;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.btn {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: #f0a725;
+  color: #1b1b1b;
+}
+
+.btn.secondary {
+  background: #eaf6ff;
+  color: #16517f;
+}
+
+.btn.danger {
+  background: #ef4444;
+  color: #fff;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.message {
+  margin: 0;
+  color: #0f4c81;
+  font-size: 0.9rem;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 14px;
+}
+
+.chip {
+  background: #f0f9ff;
+  color: #16517f;
+  border: 1px solid #c5dff2;
+  border-radius: 999px;
+  padding: 7px 11px;
+  font-size: 0.82rem;
+}
+
+.tour-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 14px;
+}
+
+.tour-card {
+  border: 1px solid #ddebf8;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.tour-card img {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+  display: block;
+}
+
+.tour-body {
+  padding: 12px;
+}
+
+.tour-body h3 {
+  margin: 0 0 8px;
+}
+
+.tour-body p {
+  margin: 0 0 7px;
+  color: #344a60;
+}
+
+.meta {
+  font-size: 0.86rem;
+}
+
+.tour-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.booking-box {
+  border-top: 1px solid #dcebf8;
+  margin-top: 8px;
+  padding-top: 8px;
+  display: grid;
+  gap: 8px;
+}
+
+.booking-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e6edf5;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 18px 18px 58px;
+  }
+
+  .hero-content {
+    margin-top: 42px;
+  }
+
+  .hero-content h1 {
+    font-size: 1.7rem;
+  }
+
+  .layout {
+    width: 95%;
+  }
+
+  .menu-links {
+    display: none;
+  }
+
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+}
